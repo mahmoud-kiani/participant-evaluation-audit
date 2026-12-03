@@ -1,0 +1,15 @@
+participant_id,split,y_true,y_pred
+synthetic_001,train,0,
+synthetic_002,train,1,
+synthetic_003,train,0,
+synthetic_004,train,1,
+synthetic_005,validation,0,0
+synthetic_006,validation,1,1
+synthetic_007,validation,0,1
+synthetic_008,validation,1,0
+synthetic_009,test,1,1
+synthetic_010,test,1,1
+synthetic_011,test,1,0
+synthetic_012,test,0,1
+synthetic_013,test,0,0
+synthetic_014,test,0,0

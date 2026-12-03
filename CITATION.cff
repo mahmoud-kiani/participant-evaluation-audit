@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the software version or commit you used. This repository has no DOI."
+type: software
+title: "Participant Evaluation Audit"
+version: 0.1.0
+date-released: 2026-12-03
+authors:
+  - family-names: "Kiani Ghaleh Tol"
+    given-names: "Mahmoud"
+    orcid: "https://orcid.org/0009-0001-7117-2593"
+repository-code: "https://github.com/mahmoud-kiani/participant-evaluation-audit"
+license: MIT
+keywords:
+  - reproducibility
+  - evaluation
+  - participant-level classification
