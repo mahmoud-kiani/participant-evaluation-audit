@@ -10,6 +10,10 @@ Maintained by [Mahmoud Kiani](https://github.com/mahmoud-kiani), PhD Candidate i
 
 Python **3.10 or later** is required. No package installation is needed.
 
+1. Open the [v0.1.0 release](https://github.com/mahmoud-kiani/participant-evaluation-audit/releases/tag/v0.1.0) and download **Source code (zip)** under Assets.
+2. Extract the archive and open a terminal in the extracted folder containing `audit_predictions.py`.
+3. Run the commands below. The first writes `report.json`; the second runs the nine software tests. On Windows, use `py` instead of `python` if that is your Python launcher.
+
 ```bash
 python audit_predictions.py synthetic_predictions.csv --output report.json
 python -m unittest -v
@@ -84,7 +88,7 @@ For software attribution, use [CITATION.cff](CITATION.cff) and identify the vers
 
 ### روش استفاده
 
-به پایتون نسخهٔ ۳٫۱۰ یا جدیدتر نیاز دارید. نصب کتابخانهٔ اضافی لازم نیست. دو دستور بخش انگلیسی، مثال ساختگی را اجرا می‌کنند و سپس آزمون‌های نرم‌افزار را بررسی می‌کنند.
+به پایتون نسخهٔ ۳٫۱۰ یا جدیدتر نیاز دارید. نصب کتابخانهٔ اضافی لازم نیست. ابتدا از [صفحهٔ نسخهٔ نخست](https://github.com/mahmoud-kiani/participant-evaluation-audit/releases/tag/v0.1.0)، فایل فشردهٔ کد منبع را در بخش Assets دریافت و از حالت فشرده خارج کنید. سپس پایانه را در پوشهٔ حاوی فایل برنامه باز کنید و دو دستور بخش انگلیسی را اجرا کنید. دستور نخست گزارش مثال ساختگی را در فایل خروجی ذخیره می‌کند؛ دستور دوم ۹ آزمون نرم‌افزاری را اجرا می‌کند. در ویندوز، اگر راه‌انداز پایتون شما با دستور py در دسترس است، آن را جایگزین python کنید.
 
 هر ردیف باید مربوط به یک شرکت‌کننده باشد. اگر یک فرد چند ضبط دارد، ابتدا باید روش تجمیع در سطح شرکت‌کننده مشخص شود. برای اعتبارسنجی متقاطع تکرارشونده نمی‌توان همین قالب را بدون تغییر به کار برد.
 
