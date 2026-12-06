@@ -21,6 +21,8 @@ python -m unittest -v
 
 The included CSV contains **14 invented records**: 4 training, 4 validation and 6 test participants. It contains no real participant data and no results from a manuscript. For the six synthetic test predictions, `tn=2`, `fp=1`, `fn=1`, `tp=2`; accuracy and F1 are both `2/3`. These are arithmetic examples, not model-performance claims.
 
+**Try the [five-minute participant overlap exercise](examples/participant-overlap/).** Run the audit on two synthetic files that differ in one participant ID, then fix the example and compare the results.
+
 ## What is checked
 
 | Check | Behaviour |
@@ -87,6 +89,8 @@ For software attribution, use [CITATION.cff](CITATION.cff) and identify the vers
 مثال همراه مخزن شامل ۱۴ رکورد کاملاً ساختگی است. این رکوردها دادهٔ واقعی افراد یا نتیجهٔ مقاله‌های پژوهشی نیستند. ابزار، سامانهٔ تشخیص افسردگی نیست و معتبر بودن بالینی یک مدل را تعیین نمی‌کند.
 
 ### روش استفاده
+
+در [تمرین پنج‌دقیقه‌ای هم‌پوشانی افراد](examples/participant-overlap/)، دو فایل ساختگی را مقایسه کنید، خطا را پیدا کنید و پس از اصلاح نمونه، ابزار را دوباره اجرا کنید.
 
 به پایتون نسخهٔ ۳٫۱۰ یا جدیدتر نیاز دارید. نصب کتابخانهٔ اضافی لازم نیست. ابتدا از [صفحهٔ نسخهٔ نخست](https://github.com/mahmoud-kiani/participant-evaluation-audit/releases/tag/v0.1.0)، فایل فشردهٔ کد منبع را در بخش Assets دریافت و از حالت فشرده خارج کنید. سپس پایانه را در پوشهٔ حاوی فایل برنامه باز کنید و دو دستور بخش انگلیسی را اجرا کنید. دستور نخست گزارش مثال ساختگی را در فایل خروجی ذخیره می‌کند؛ دستور دوم ۹ آزمون نرم‌افزاری را اجرا می‌کند. در ویندوز، اگر راه‌انداز پایتون شما با دستور py در دسترس است، آن را جایگزین python کنید.
 
