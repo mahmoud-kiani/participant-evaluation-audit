@@ -5,6 +5,8 @@
 
 چطور می‌فهمیم یک نفر هم در داده‌های آموزش و هم در داده‌های آزمون حضور دارد؟ در این تمرین، دو فایل با هشت ردیف ساختگی داریم. تنها تفاوتشان یک شناسه در بخش آزمون است.
 
+[ویدئوی ۶۶ ثانیه‌ای اجرای تمرین در لینکدین](https://www.linkedin.com/feed/update/urn:li:ugcPost:7535408313371590657/) با زیرنویس فارسی و خلاصهٔ انگلیسی.
+
 ۱. [فایل ZIP همراه تمرین](https://github.com/mahmoud-kiani/participant-evaluation-audit/archive/refs/heads/main.zip) را دریافت و استخراج کنید. پوشهٔ استخراج‌شده‌ای را باز کنید که فایل `audit_predictions.py` در آن است. در ویندوز، در همان پوشه، روی نوار آدرس بزنید، `powershell` را تایپ کنید و کلید ورود را بزنید. به پایتون ۳٫۱۰ یا جدیدتر نیاز دارید. نصب کتابخانهٔ اضافی لازم نیست.
 
 ۲. قبل از اجرا، [فایل سالم](01_clean.csv) و [فایل دارای هم‌پوشانی](02_overlap.csv) را مقایسه کنید. کدام شناسه هم در آموزش است و هم در آزمون؟ حدس بزنید ابزار برای کدام فایل معیارهای عملکرد را گزارش می‌کند.
@@ -31,6 +33,8 @@ python audit_predictions.py examples/participant-overlap/02_overlap.csv --output
 </div>
 
 ## English
+
+[Watch the 66-second walkthrough on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7535408313371590657/) with Persian subtitles and an on-screen English summary.
 
 Both files contain eight synthetic records. They differ in one cell. Before running the two commands above, compare the files and predict which one should produce evaluation metrics.
 
