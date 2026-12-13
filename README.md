@@ -1,5 +1,7 @@
 # Participant Evaluation Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139810.svg)](https://doi.org/10.5281/zenodo.25139810)
+
 **Inspect the participant counts behind a binary-classification score.**
 
 A small, dependency-free Python tool for auditing **one fixed train / validation / test partition**. It checks participant identifiers before producing classification metrics. It is an initial research-support utility, not a depression classifier or a clinical validation tool.
@@ -74,7 +76,9 @@ This utility does not train a model, estimate clinical validity, compute AUC, re
 
 Please open an issue with a minimal **synthetic** example and expected behaviour. Never submit identifying, clinical or restricted dataset records in an issue or pull request. Run `python -m unittest -v` before proposing a change. The project is at version `0.1.0`; its interface may evolve.
 
-For software attribution, use [CITATION.cff](CITATION.cff) and identify the version or commit you used. This repository has no assigned DOI. Code and accompanying synthetic examples are distributed under the [MIT license](LICENSE).
+Kiani Ghaleh Tol, M. (2026). *Participant Evaluation Audit* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25139810
+
+See [CITATION.cff](CITATION.cff) for citation metadata. If you used a different revision, specify its version or commit. Code and accompanying synthetic examples are distributed under the [MIT license](LICENSE).
 
 ---
 
@@ -99,6 +103,8 @@ For software attribution, use [CITATION.cff](CITATION.cff) and identify the vers
 در صورت مشاهدهٔ هم‌پوشانی افراد، تکرار ردیف‌ها یا ناسازگاری برچسب‌ها، معیارها محاسبه نمی‌شوند. نسبت‌هایی که مخرج صفر دارند، با مقدار تهی گزارش می‌شوند. گذر از این بررسی‌ها به‌تنهایی نبودِ نشت اطلاعات یا سوگیری را اثبات نمی‌کند.
 
 برای گزارش اشکال، فقط از مثال‌های ساختگی استفاده کنید. داده‌های شناسایی‌پذیر، بالینی یا دارای محدودیت انتشار را در مخزن، بخش گفت‌وگو یا گزارش اشکال بارگذاری نکنید.
+
+برای استناد به نسخهٔ ۰٫۱٫۰، از [شناسهٔ دیجیتال نرم‌افزار در زنودو](https://doi.org/10.5281/zenodo.25139810) و مشخصات بخش انگلیسی استفاده کنید.
 
 **نگه‌دارنده: محمود کیانی، کاندیدای دکتری هوش مصنوعی**
 
